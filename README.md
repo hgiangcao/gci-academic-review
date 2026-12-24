@@ -1,6 +1,6 @@
-# GCI Academic Review — V4
+# GCI Academic Review — V4.1
 
-Bộ skill review khoa học **tổng quát**, dùng cho mọi lĩnh vực và loại đề tài. Hai skill độc lập dùng chung một framework đánh giá và kiểm chứng, với tiêu chí chuyên biệt cho bài báo khoa học và research proposal. Không tích hợp quy định cố định của một hội nghị, journal, quỹ, project hay lĩnh vực riêng.
+Bộ skill review khoa học **tổng quát**, dùng cho mọi lĩnh vực và loại đề tài. Hai skill độc lập dùng chung một framework đánh giá và kiểm chứng, với tiêu chí chuyên biệt cho bài báo khoa học và research proposal. Phần lõi không tích hợp quy định cố định của một hội nghị, journal, quỹ, project hay lĩnh vực riêng. Riêng `gci-proposal-review` có thêm module NSTC (Đài Loan), chỉ được đọc khi proposal nộp cho NSTC.
 
 - [$gci-paper-review](.agents/skills/gci-paper-review/SKILL.md): nghiên cứu đã thực hiện, chất lượng lập luận, writing, tính mới, phương pháp, kết quả, bằng chứng và khả năng tái lập.
 - [$gci-proposal-review](.agents/skills/gci-proposal-review/SKILL.md): nghiên cứu dự kiến, lập luận, writing, aims, giải pháp, thiết kế đánh giá, tính khả thi, tiến độ, nguồn lực và rủi ro.
@@ -15,7 +15,8 @@ Bộ skill review khoa học **tổng quát**, dùng cho mọi lĩnh vực và l
 | `writing.md` | Chất lượng scientific writing: cấu trúc, lập luận ở cấp đoạn/câu, research story, clarity, citation và figures/tables. |
 | `methodology.md` | Tính đúng đắn, mức độ chi tiết, triển khai, thiết kế đánh giá, kiểm chứng, tái lập và rủi ro. |
 | `reporting.md` | Các mode, mức độ nghiêm trọng, định dạng nhận xét, comparative review và revision-check. |
-| `audit.md` | Tiêu chí riêng cho paper hoặc proposal theo đúng tính chất của tài liệu. |
+| `audit.md` | Tiêu chí riêng cho paper hoặc proposal theo đúng tính chất của tài liệu. Bản proposal có thêm lượt “lý do từ chối mạnh nhất”. |
+| `nstc.md` | Chỉ có ở `gci-proposal-review`: năm trọng tâm review của NSTC, nội dung bắt buộc và giới hạn trang của CM03 (khối Engineering). |
 
 Sáu reference chung được giữ **giống hệt nhau** ở hai thư mục để mỗi skill có thể được cài và sử dụng độc lập. Khi cập nhật tiêu chí chung, cập nhật đồng nhất cả hai bản. File `audit.md` được chuyên biệt theo loại tài liệu.
 
@@ -27,6 +28,7 @@ Ví dụ:
 - `$gci-paper-review Review toàn diện bản thảo, tập trung vào novelty, logic và bằng chứng.`
 - `$gci-paper-review Chỉ đánh giá scientific writing và cấu trúc Introduction.`
 - `$gci-proposal-review Review proposal, kiểm tra alignment giữa mục tiêu, phương pháp, đánh giá và tính khả thi.`
+- `$gci-proposal-review Full review bản CM03 này cho NSTC, khối Engineering, đề tài cá nhân nhiều năm.`
 - `$gci-proposal-review So sánh với các accepted proposals được cung cấp, chỉ rõ khác biệt có ý nghĩa và cách cải thiện.`
 
 Các mode: full-review, quick-review, section-review, writing-review, logic-review, technical-review, novelty-review, feasibility-review, experiment-review, comparative-review, mock-reviewer, revision-check và submission-readiness.
