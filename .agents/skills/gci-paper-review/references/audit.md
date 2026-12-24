@@ -22,10 +22,10 @@ Build claim → evidence/result/proof → comparator → support/limitations. Id
 - Inspect claims about causal effects, reliability, safety, privacy and other impact only within what the specific study and evidence establish.
 
 ## 3. Submission suitability and corrective action
-Assess rigor/readability relative to the actual manuscript stage and verified venue instructions if available. Identify readiness concerns, not a fabricated acceptance verdict. Separate:
+Assess rigor/readability relative to the actual manuscript stage and verified venue instructions if available. Distinguish scientific adequacy, narrative quality, target fit and administrative compliance. Test whether a trained reader can identify the core contribution without relying on bibliography for a central method step; if a running example or framing case is used, trace it through the method and evaluation. For final submission audit, inspect bibliography/citations, rendered figure/table legibility and captions, equations, abbreviations and cross-references, and actual verified format rules. Keep stylistic preferences distinct from merit blockers. Identify readiness concerns, not a fabricated acceptance verdict. Separate:
 1. Rewriting or correcting a claim, structure or notation.
 2. Clarifying an existing method/experiment already performed.
 3. Correcting invalid methodology or analysis.
 4. Additional experiments/results or evidence needed.
 5. Better contextualization, appropriately scoped conclusions or administrative checks.
-State what is necessary versus optional and how to verify closure. On revision, apply the shared issue-to-change audit. A polished paper is not submission-ready if its central reasoning or evidence is deficient.
+State what is necessary versus optional and how to verify closure. For new work, specify the minimum adequate evidence and what different outcomes would imply using [verification.md](verification.md), plus a defensible narrower claim when appropriate. Apply the readiness gates in [review-protocol.md](review-protocol.md). On revision, apply the shared issue-to-change audit. A polished paper is not submission-ready if its central reasoning or evidence is deficient.

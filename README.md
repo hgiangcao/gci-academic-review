@@ -1,4 +1,4 @@
-# GCI Academic Review — V3
+# GCI Academic Review — V4
 
 Bộ skill review khoa học **tổng quát**, dùng cho mọi lĩnh vực và loại đề tài. Hai skill độc lập dùng chung một framework đánh giá và kiểm chứng, với tiêu chí chuyên biệt cho bài báo khoa học và research proposal. Không tích hợp quy định cố định của một hội nghị, journal, quỹ, project hay lĩnh vực riêng.
 
@@ -9,13 +9,15 @@ Bộ skill review khoa học **tổng quát**, dùng cho mọi lĩnh vực và l
 
 | Reference | Chức năng |
 |---|---|
+| `review-protocol.md` | Quy trình review nhiều lớp, tiêu chí xác định trước, phản biện và phân xử, quality gates. |
+| `verification.md` | Evidence ledger, bằng chứng có locator rõ, kiểm chứng nguồn/novelty, outcome-to-claim và giới hạn xác minh. |
 | `core.md` | Khung review khoa học chung: problem, gap, questions/aims, novelty, contribution, logic, evidence, feasibility. |
 | `writing.md` | Chất lượng scientific writing: cấu trúc, lập luận ở cấp đoạn/câu, research story, clarity, citation và figures/tables. |
 | `methodology.md` | Tính đúng đắn, mức độ chi tiết, triển khai, thiết kế đánh giá, kiểm chứng, tái lập và rủi ro. |
 | `reporting.md` | Các mode, mức độ nghiêm trọng, định dạng nhận xét, comparative review và revision-check. |
 | `audit.md` | Tiêu chí riêng cho paper hoặc proposal theo đúng tính chất của tài liệu. |
 
-Bốn reference chung được giữ **giống hệt nhau** ở hai thư mục để mỗi skill có thể được cài và sử dụng độc lập. Khi cập nhật tiêu chí chung, cập nhật đồng nhất cả hai bản. File `audit.md` được chuyên biệt theo loại tài liệu.
+Sáu reference chung được giữ **giống hệt nhau** ở hai thư mục để mỗi skill có thể được cài và sử dụng độc lập. Khi cập nhật tiêu chí chung, cập nhật đồng nhất cả hai bản. File `audit.md` được chuyên biệt theo loại tài liệu.
 
 ## Cài đặt / sử dụng
 
@@ -29,6 +31,10 @@ Ví dụ:
 
 Các mode: full-review, quick-review, section-review, writing-review, logic-review, technical-review, novelty-review, feasibility-review, experiment-review, comparative-review, mock-reviewer, revision-check và submission-readiness.
 Mặc định trả lời bằng ngôn ngữ người dùng. Full review bao phủ các vấn đề quan trọng có bằng chứng, không giới hạn số lượng tùy ý; quick review ưu tiên tối đa năm vấn đề và không bỏ sót blocker. Mỗi nhận xét phải xác định vị trí, bằng chứng, hệ quả và giải pháp có thể kiểm chứng. Không chấm điểm khi không cần, không dự đoán acceptance/funding, không bịa kết quả hoặc nguồn.
+
+## V4: kiểm chứng thiết kế với các skill bên ngoài
+
+Xem [SOURCE_COMPARISON.md](SOURCE_COMPARISON.md) để thấy nguồn GitHub đã đọc, nội dung V3 đã bao phủ, các cơ chế được bổ sung vào V4 và những quyết định không sao chép. Đây là đối chiếu nội dung/quy trình, không phải benchmark hiệu suất hoặc xác nhận chất lượng review ngang bằng bằng thực nghiệm.
 
 ## Nguồn tham khảo thiết kế
 
