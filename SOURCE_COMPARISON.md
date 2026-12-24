@@ -48,3 +48,7 @@ The file blob SHA (first 12 hexadecimal characters) identifies the exact revisio
 | Imbad0202/academic-research-skills | [academic-paper-reviewer/references/editorial_decision_standards.md](https://github.com/Imbad0202/academic-research-skills/blob/main/academic-paper-reviewer/references/editorial_decision_standards.md) | `85ad97ca94d8` |
 | Imbad0202/academic-research-skills | [academic-paper-reviewer/references/re_review_mode_protocol.md](https://github.com/Imbad0202/academic-research-skills/blob/main/academic-paper-reviewer/references/re_review_mode_protocol.md) | `e4c66f8b68f3` |
 | HKUSTDial/Supervisor-Skills | [skills/pre-submission-reviewer/references/logic-and-structure.md](https://github.com/HKUSTDial/Supervisor-Skills/blob/main/skills/pre-submission-reviewer/references/logic-and-structure.md) | `f1980f164a58` |
+
+## V4.1 additions (2026-12-24)
+- **Strongest case for rejection** (`gci-proposal-review/references/audit.md`, section 4): adapts the attack-then-defend idea of ARIS [skills/kill-argument/SKILL.md](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/kill-argument/SKILL.md) to proposals, in original wording. ARIS uses two fresh external reviewers; here one reviewer writes both sides and the report must say so.
+- **NSTC overlay** (`gci-proposal-review/references/nstc.md`): written from NSTC regulations and forms, not from another skill. It is loaded only for NSTC targets, so the shared core stays free of funder rules. This narrows the earlier decision against fixed agency requirements.

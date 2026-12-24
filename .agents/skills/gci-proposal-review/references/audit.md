@@ -29,3 +29,10 @@ Check if a panelist outside the precise topic can understand the problem, signif
 
 ## 3. Proposal review outcome
 Rank deficiencies separately in scientific merit, specificity/testability, feasibility/resources, writing/logic, and verified administrative fit. Recommend concrete improvements (e.g., explain a method mechanism and define an input/output, add a validation design, revise dependencies, support an evidence claim, bound a contribution), not generic requests for “more details.” Specify how to verify each correction. If reviewing reference funded proposals, compare observed structural and methodological depth without importing their claims or inferring a funder's decision. If reviewing the whole application, inventory supplied forms, compare cross-document consistency and label unchecked compliance. Do not predict funding probabilities or invent reviewer criteria.
+
+## 4. Strongest case for rejection
+Run in full-review, mock-reviewer and submission-readiness modes, after the findings are drafted. A balanced list can bury the one argument that would sink the proposal; this pass must commit to it.
+1. **Attack.** In at most 200 words, write the single most damaging case a skeptical but fair panelist could make. Build it on one central weakness, use only evidence with locators, and aim at the core proposition rather than wording. Do not list several minor issues.
+2. **Defend.** Split the attack into its separate points. For each, look through the whole proposal for the best answer and classify it: answered in the text (locator) / partly answered / unanswered. A reply that exists only in the reviewer's reasoning counts as unanswered, because the panel will not see it.
+3. **Resolve.** For each partly answered or unanswered point, give the smallest change to the proposal that would answer it and where it belongs. Link it to an existing finding ID, or add a finding if it is new. Recheck the severity of linked findings.
+4. **Report** the attack, the point-by-point table and the changes. State that one reviewer wrote both sides. If the attack is fully answered, say so; do not manufacture a fatal flaw or predict the funding decision.
