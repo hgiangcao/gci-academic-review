@@ -1,26 +1,42 @@
-# GCI Academic Review
+# GCI Academic Review — V3
 
-Hai skill độc lập dùng cùng quy tắc kiểm chứng. Mở thư mục repo trong Codex hoặc sao chép từng thư mục con của .agents/skills vào ~/.agents/skills. Không cần API riêng. Giữ tài liệu mật ngoài repo.
+Bộ skill review khoa học **tổng quát**, dùng cho mọi lĩnh vực và loại đề tài. Hai skill độc lập dùng chung một framework đánh giá và kiểm chứng, với tiêu chí chuyên biệt cho bài báo khoa học và research proposal. Không tích hợp quy định cố định của một hội nghị, journal, quỹ, project hay lĩnh vực riêng.
 
-- [$gci-paper-review](.agents/skills/gci-paper-review/SKILL.md) Đánh giá bản thảo của tôi trong paper.pdf.
-- [$gci-proposal-review](.agents/skills/gci-proposal-review/SKILL.md) Đối chiếu mục tiêu, phương pháp, tiến độ và ngân sách trong proposal.pdf.
+- [$gci-paper-review](.agents/skills/gci-paper-review/SKILL.md): nghiên cứu đã thực hiện, chất lượng lập luận, writing, tính mới, phương pháp, kết quả, bằng chứng và khả năng tái lập.
+- [$gci-proposal-review](.agents/skills/gci-proposal-review/SKILL.md): nghiên cứu dự kiến, lập luận, writing, aims, giải pháp, thiết kế đánh giá, tính khả thi, tiến độ, nguồn lực và rủi ro.
 
-Mặc định trả lời bằng ngôn ngữ người dùng. Ưu tiên tối đa 5 vấn đề, giữ mọi lỗi nghiêm trọng. Chỉ dùng với tài liệu được phép xử lý bằng AI.
+## Cấu trúc và tiêu chí
 
-## Ví dụ kiểm thử thủ công
+| Reference | Chức năng |
+|---|---|
+| `core.md` | Khung review khoa học chung: problem, gap, questions/aims, novelty, contribution, logic, evidence, feasibility. |
+| `writing.md` | Chất lượng scientific writing: cấu trúc, lập luận ở cấp đoạn/câu, research story, clarity, citation và figures/tables. |
+| `methodology.md` | Tính đúng đắn, mức độ chi tiết, triển khai, thiết kế đánh giá, kiểm chứng, tái lập và rủi ro. |
+| `reporting.md` | Các mode, mức độ nghiêm trọng, định dạng nhận xét, comparative review và revision-check. |
+| `audit.md` | Tiêu chí riêng cho paper hoặc proposal theo đúng tính chất của tài liệu. |
 
-| Vấn đề (vị trí) | Lý do | Giải pháp |
-|---|---|---|
-| Chính — Bảng 2 thay cả mô hình và dữ liệu | Chưa tách được tác động của mô hình | So sánh trên cùng dữ liệu hoặc thu hẹp kết luận |
-| Nghiêm trọng — Mốc 1 cần thiết bị trước ngày nhận | Không thể nghiệm thu đúng hạn | Kiểm thử bằng dữ liệu ghi trước rồi xác nhận khi có thiết bị |
+Bốn reference chung được giữ **giống hệt nhau** ở hai thư mục để mỗi skill có thể được cài và sử dụng độc lập. Khi cập nhật tiêu chí chung, cập nhật đồng nhất cả hai bản. File `audit.md` được chuyên biệt theo loại tài liệu.
 
-Nếu phụ lục đã có đối chứng phù hợp, bỏ nhận xét đầu. Nếu có thiết bị mượn đúng hạn, bỏ nhận xét thứ hai. Với tài liệu trích đoạn, nêu giới hạn thay vì khẳng định nội dung bị thiếu.
+## Cài đặt / sử dụng
+
+Mở thư mục repo trong Codex hoặc sao chép từng thư mục con của `.agents/skills` (cả thư mục `references`) vào `~/.agents/skills`. Không cần API riêng. Chỉ review tài liệu được phép xử lý bằng AI và giữ tài liệu mật ngoài repo.
+
+Ví dụ:
+- `$gci-paper-review Review toàn diện bản thảo, tập trung vào novelty, logic và bằng chứng.`
+- `$gci-paper-review Chỉ đánh giá scientific writing và cấu trúc Introduction.`
+- `$gci-proposal-review Review proposal, kiểm tra alignment giữa mục tiêu, phương pháp, đánh giá và tính khả thi.`
+- `$gci-proposal-review So sánh với các accepted proposals được cung cấp, chỉ rõ khác biệt có ý nghĩa và cách cải thiện.`
+
+Các mode: full-review, quick-review, section-review, writing-review, logic-review, technical-review, novelty-review, feasibility-review, experiment-review, comparative-review, mock-reviewer, revision-check và submission-readiness.
+Mặc định trả lời bằng ngôn ngữ người dùng. Full review bao phủ các vấn đề quan trọng có bằng chứng, không giới hạn số lượng tùy ý; quick review ưu tiên tối đa năm vấn đề và không bỏ sót blocker. Mỗi nhận xét phải xác định vị trí, bằng chứng, hệ quả và giải pháp có thể kiểm chứng. Không chấm điểm khi không cần, không dự đoán acceptance/funding, không bịa kết quả hoặc nguồn.
 
 ## Nguồn tham khảo thiết kế
 
-- [ARIS](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) đối chiếu kết luận với kết quả.
-- [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills) kiểm tra phản biện ngược và bản sửa.
-- [K-Dense](https://github.com/K-Dense-AI/scientific-agent-skills) kiểm chứng bằng chứng và quyền xử lý.
-- [jam-cc](https://github.com/jam-cc/paper-review.skill) so sánh công bằng với nghiên cứu trước.
+- [ARIS](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep): kiểm tra lập luận, refinement kỹ thuật và đối chiếu kết luận với kết quả.
+- [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills): các góc nhìn review, phản biện ngược và revision verification.
+- [K-Dense](https://github.com/K-Dense-AI/scientific-agent-skills): kiểm chứng bằng chứng, critical thinking và grant review.
+- [HKUST Supervisor Skills](https://github.com/HKUSTDial/Supervisor-Skills): tư duy nghiên cứu, research story, novelty và scientific writing.
+- [DeerFlow](https://github.com/bytedance/deer-flow): đọc hiểu bài và đối chiếu claim–evidence.
+- [jam-cc](https://github.com/jam-cc/paper-review.skill): so sánh công bằng với nghiên cứu trước.
 
-Hướng dẫn được viết riêng. Đây là bộ chung, chưa tích hợp quy định riêng của từng hội nghị hay quỹ.
+Hướng dẫn viết riêng, không ghép nguyên văn các repo. Kiểm tra license nguồn khi tái sử dụng nội dung trực tiếp. Đây là framework hỗ trợ review, không phải official rubric; nếu cần kiểm tra một venue hoặc funding call, sử dụng nguồn chính thức phù hợp với năm, track và loại tài liệu. Chưa benchmark chất lượng review trên corpus nghiên cứu.
